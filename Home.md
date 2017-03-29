@@ -10,4 +10,4 @@ Welcome to the pipes wiki!
 > `myPipe.connect(server, "\\\\.\\pipe\\myPipeName");`   
 
 ## Sending a message
-<This can be done using the 'sendmessage()' function 
+> This can be done using the `sendmessage()` function 
