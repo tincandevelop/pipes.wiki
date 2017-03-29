@@ -8,3 +8,5 @@ Welcome to the pipes wiki!
 > Then you will need to initialize your pipe using the `pipe.connect()` function; this accepts 2 arguments: the first an `enum`, with value `client` or `server` depending on which you want to create; the second an `std::string`, the name of the address of the pipe file.
 >
 > `myPipe.connect(server, "\\\\.\\pipe\\myPipeName");`   
+
+##Sending a message
