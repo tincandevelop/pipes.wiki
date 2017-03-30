@@ -10,4 +10,8 @@ Welcome to the pipes wiki!
 > `myPipe.connect(server, "\\\\.\\pipe\\myPipeName");`   
 
 ## Sending a message
-> This can be done using the `sendmessage()` function ; this accepts 1 argument, an `std::string`, this is the message string you want to send.
+> This can be done using the `sendMessage()` function ; this accepts 1 argument, an `std::string`, this is the message string you want to send.
+>
+> `myPipe.sendMessage("My message here!");`
+
+## Receiving a message 
