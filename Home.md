@@ -13,5 +13,7 @@ Welcome to the pipes wiki!
 > This can be done using the `sendMessage()` function ; this accepts 1 argument, an `std::string`, this is the message string you want to send.
 >
 > `myPipe.sendMessage("My message here!");`
+#### Note:
+> `sendMessage()` can only be called after `connect()` has been run and returned the value of `true`. 
 
 ## Receiving a message 
